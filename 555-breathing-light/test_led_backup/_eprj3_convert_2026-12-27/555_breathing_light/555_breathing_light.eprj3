@@ -1,0 +1,76 @@
+{
+  "name": "555_breathing_light",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-27 10:21:37",
+  "updated_at": "2026-12-27 10:21:37",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "config": "{\"type\":\"DOCHEAD\",\"ticket\":3}||{\"docType\":\"BOARD\",\"client\":\"35cb444b241f3d93\",\"uuid\":\"2df0195827b06246\",\"updateTime\":1798256544412,\"version\":\"1798256544412\",\"editVersion\":\"4.1.140\",\"user\":{\"uuid\":\"0819f05c4eef4c71ace90d822a990e87\",\"username\":\"LCSC\",\"nickname\":\"LCSC\"}}|\n{\"type\":\"META\",\"ticket\":3,\"id\":\"META\"}||{\"title\":\"Board1\",\"zIndex\":1}|\n{\"type\":\"DOCHEAD\",\"ticket\":102}||{\"docType\":\"CONFIG\",\"client\":\"35cb444b241f3d93\",\"uuid\":\"CONFIG\",\"updateTime\":1798256545676,\"version\":\"1798256545676\",\"editVersion\":\"4.1.140\",\"user\":{\"uuid\":\"0819f05c4eef4c71ace90d822a990e87\",\"nickname\":\"LCSC\",\"username\":\"LCSC\",\"avatar\":\"\"}}|\n{\"type\":\"UNIVERSAL\",\"ticket\":1,\"id\":\"UNIVERSAL\"}||{\"allowLibRename\":true,\"defaultNetName\":true,\"wireMultipleNet\":true,\"netFlagCrossLayerConnection\":true,\"netLabelCrossPageConnection\":true,\"busGenerateNetClass\":true,\"relevanceDisplayRow\":\"SINGLE\",\"relevanceBelongSchPage\":\"NAME\",\"relevanceLocation\":\"ZONE\",\"multipartCrossLayer\":true,\"nonElectronicAddIntoBom\":false,\"nonElectronicUpdatePcb\":false}|\n{\"type\":\"META\",\"ticket\":60,\"id\":\"META\",\"firstTicket\":2}||{\"defaultSheet\":\"329fd858633745ee\"}",
+  "profile": {
+    "boards": {
+      "2df0195827b06246": {
+        "uuid": "2df0195827b06246",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "3088c57a6c20b8a6": {
+        "uuid": "3088c57a6c20b8a6",
+        "name": "Schematic1",
+        "board": "2df0195827b06246",
+        "source": "",
+        "version": "1798256544461",
+        "updateTime": 1798256544461
+      }
+    },
+    "sheets": {
+      "93bde46050fa487d": {
+        "uuid": "93bde46050fa487d",
+        "title": "P1",
+        "schematic_uuid": "3088c57a6c20b8a6",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798291177492",
+        "updateTime": 1798291177492
+      }
+    },
+    "pcbs": {
+      "b895531c8775ac67": {
+        "uuid": "b895531c8775ac67",
+        "title": "PCB1",
+        "board": "2df0195827b06246",
+        "zIndex": null,
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798294877058",
+        "updateTime": 1798294877058
+      }
+    },
+    "panels": {
+      "fa84ee840b7b211b": {
+        "uuid": "fa84ee840b7b211b",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "E:\\嘉立创\\工程\\555_breathing_light\\_eprj3_convert/",
+      "username": "",
+      "nickname": ""
+    }
+  }
+}
